@@ -8,9 +8,13 @@
     "nx": "24.1.1",
     "prettier": "^3.6.2",
     "tslib": "^2.8.1",
-    "typescript": "~7.0.0"
+    "typescript": "~6.0.0"
   },
   "license": "MIT",
+  "overrides": {
+    "minimatch": "^11.0.13",
+    "yaml": "^2.9.0"
+  },
   "name": "@callback-window/source",
   "private": true,
   "repository": {
@@ -23,5 +27,12 @@
   "version": "0.0.0",
   "workspaces": [
     "packages/*"
-  ]
+  ],
+  "allowScripts": {
+    "@swc/core@1.16.30": true,
+    "esbuild@0.28.2": true,
+    "oxc-resolver@11.7.2": true,
+    "fsevents": false,
+    "nx": false
+  }
 }
