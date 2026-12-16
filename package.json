@@ -29,10 +29,10 @@
     "packages/*"
   ],
   "allowScripts": {
-    "@swc/core@1.16.30": true,
     "esbuild@0.28.2": true,
     "oxc-resolver@11.7.2": true,
     "fsevents": false,
-    "nx": false
+    "nx": false,
+    "@swc/core@1.16.31": true
   }
 }
